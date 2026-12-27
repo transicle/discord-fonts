@@ -1,0 +1,19 @@
+@font-face {
+    font-family: "Zilla Slab";
+    src: url("./zilla-slab.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 100 900;
+    font-display: swap;
+}
+
+* {
+    margin: 0;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Zilla Slab", "gg sans", Arial, sans-serif;
+    background: #f8f8f8;
+    color: #171717;
+}
