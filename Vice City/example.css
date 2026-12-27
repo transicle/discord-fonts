@@ -1,5 +1,5 @@
 @font-face {
-    font-family: "Pricedown";
+    font-family: "Vice City";
     src: url("./pricedown.woff2") format("woff2");
     font-style: normal;
     font-weight: 100 900;
@@ -13,7 +13,7 @@
 }
 
 body {
-    font-family: "Pricedown", "gg sans", Arial, sans-serif;
+    font-family: "Vice City", "gg sans", Arial, sans-serif;
     background: #f8f8f8;
     color: #171717;
 }

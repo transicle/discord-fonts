@@ -1,5 +1,5 @@
 @font-face {
-    font-family: "Cherry Bomb";
+    font-family: "Sakura";
     src: url("./cherry-bomb.woff2") format("woff2");
     font-style: normal;
     font-weight: 100 900;
@@ -13,7 +13,7 @@
 }
 
 body {
-    font-family: "Cherry Bomb", "gg sans", Arial, sans-serif;
+    font-family: "Sakura", "gg sans", Arial, sans-serif;
     background: #f8f8f8;
     color: #171717;
 }
